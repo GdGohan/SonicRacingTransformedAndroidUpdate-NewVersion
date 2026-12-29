@@ -127,7 +127,8 @@ check audio type and convert to wav: https://katiefrogs.github.io/vgmstream-web/
 Extract audios:
 https://github.com/f1ac/Wwise-Audio-Unpacker/releases/tag/1.3
 
-Wwise 2013:https://www.nexusmods.com/witcher3/mods/3234
+## Wwise to create custom audio
+[Wwise 2013](https://www.nexusmods.com/witcher3/mods/3234)
 
 Recommended audio db = 3 to 4.5
 
@@ -137,20 +138,21 @@ Audio(sfx): loop=0, stream=0/1 and ADPCM encode
 
 Voice: loop=0, stream=0 and ADPCM encode
 
-(Music) (Recommended) Fusion Tools:https://www.nexusmods.com/mafiadefinitiveedition/mods/98 
+## Tools for importing and exporting audio.
 
-.Net Core:
-(.Net Desktop)https://dotnet.microsoft.com/pt-br/download/dotnet/3.1
+(Music) (Recommended) [Fusion Tools](https://www.nexusmods.com/mafiadefinitiveedition/mods/98)
+
+[.Net 3.1](https://dotnet.microsoft.com/pt-br/download/dotnet/3.1)
 or
-https://dotnet.microsoft.com/pt-br/download/dotnet/thank-you/runtime-desktop-3.1.0-windows-x64-installer
+[.Net Desktop 3.1](https://dotnet.microsoft.com/pt-br/download/dotnet/thank-you/runtime-desktop-3.1.0-windows-x64-installer)
 
-or Ringing Bloom:https://github.com/Silvris/RingingBloom/releases/tag/v2.1
+or [Ringing Bloom](https://github.com/Silvris/RingingBloom/releases/tag/v2.1)
 
-(experimental) HxD editor:https://mh-nexus.de/en/downloads.php?product=HxD20
+(experimental) [HxD editor](https://mh-nexus.de/en/downloads.php?product=HxD20)
 
 (Voice) Best Choice for editing (backup the .pck file before): https://smacktalks.org/forums/topic/79306-released-sound-editor%C2%A0version-2101/
 
-alternative (Sound Editor 2018):https://smacktalks.org/forums/topic/68040-sound-editor-2018-released-version-141/page/12/
+alternative [(Sound Editor 2018)](https://smacktalks.org/forums/topic/68040-sound-editor-2018-released-version-141/page/12/)
 
 and to listen to the audios + check id: https://www.nexusmods.com/mafiadefinitiveedition/mods/98
 
