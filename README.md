@@ -1,5 +1,10 @@
 # SonicRacingTransformedAndroidUpdate-NewVersion
 
+## New Projects!
+- [A new modification of the new port based on the Steam version!](https://github.com/GdGohan/Transformed-Mobile-Driver-Import-)
+
+- [A new Android port based on the 64-bit iOS version! Including new features and 64-bit support](https://github.com/GdGohan/Sonic-Racing-Transformed-Mobile-Plus)
+
 ## Android 14+
 - 32Bits only
   - Try Virtual Master (Virtual Android 7) or Shizuku with Install with options for Android 14 onwards
@@ -56,7 +61,8 @@ If you are using the Lite OBB, then you'll need the Lite variants of the APK, ot
    - 🎮 **v4.2d (based on v545632)**
    - **v4d (based on v534439)**
    - Normal variants:
-      - 📂 **[Latest](https://drive.google.com/drive/folders/15Vo_5ReCqO0dtxRoQhrZVboGNr5kHBjv)**
+      - 📂 **[Latest](https://drive.google.com/drive/folders/15Vo_5ReCqO0dtxRoQhrZVboGNr5kHBjv)**
+
       - **[v4 (based on v531960)](https://drive.google.com/file/d/1QlEv6_yjv0R27yDAfo-FL4sAvn1TOofP/view?usp=drive_link)**
    - Lite variants:
         - 📂 **[Latest](https://drive.google.com/drive/folders/1ao9d61TQrWULvq1UpywPka6AAzzElK5p)**
