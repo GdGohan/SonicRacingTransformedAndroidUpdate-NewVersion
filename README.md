@@ -90,7 +90,7 @@ wait a few seconds until the black screen no
 longer appears, just in case, check if the game 
 has sound while waiting.
 
-•What changed in this version:
+## What changed in this mod:
 
 --V530506/V530620/V531178/V531960/V534439/V545632--
 
