@@ -127,7 +127,7 @@ check audio type and convert to wav: https://katiefrogs.github.io/vgmstream-web/
 Extract audios:
 https://github.com/f1ac/Wwise-Audio-Unpacker/releases/tag/1.3
 
-## Wwise to create custom audio
+### Wwise to create custom audio
 [Wwise 2013](https://www.nexusmods.com/witcher3/mods/3234)
 
 Recommended audio db = 3 to 4.5
@@ -138,7 +138,7 @@ Audio(sfx): loop=0, stream=0/1 and ADPCM encode
 
 Voice: loop=0, stream=0 and ADPCM encode
 
-## Tools for importing and exporting audio.
+### Tools for importing and exporting audio.
 
 (Music) (Recommended) [Fusion Tools](https://www.nexusmods.com/mafiadefinitiveedition/mods/98)
 
