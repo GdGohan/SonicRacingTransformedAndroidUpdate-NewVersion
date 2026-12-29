@@ -79,7 +79,7 @@ If you are using the Lite OBB, then you'll need the Lite variants of the APK, ot
 
 Hope this is useful to someone! I just wanted to post this somewhere people can see.
 
-UPDATE V4:
+## UPDATE V4:
 Apk for all GPUs, using Mali obb (use obb from v4, is the most updated. The difference between GPU types in the game is only related to textures, and the textures in the Mali version uses ETC1, which supports any device from Android 4+, with any GPU)
 
 V4.2B:
@@ -102,13 +102,13 @@ and larger screens
 
 on my cell phone)
 
--support for new android
+-Support for new Android versions
 
-(tested on moto g7 play android 13 LineageOS),
+-Bug fix: Buttons not showing
 
-It's not a guarantee, but it's a good alternative 
+(tested on Moto G7 Play with Android 13 from LineageOS rom and Samsung Galaxy A05s)
 
-because it's a different version (even if it's old, except V545632) 
+## Old
 
 APK V1/V2:
 
@@ -120,17 +120,7 @@ Step 1.(Go to Settings > About Phone, tap on the ‘Build Number’ 5 to 6 times
 
 Step 2.(Go to System > Developer Options, find the option ‘Smallest Width’ and enter the 360 value). Make sure to note down the default value so that you can restore it back.
 
--Bug fixed:Buttons not showing
-
--supports different obb, just edit the apk code 
-
-and adapt it to load the obb 
-
-(This is already possible in unmodified/
-
-original apk)
-
--Custom Audio
+## Custom Audio
 
 check audio type and convert to wav: https://katiefrogs.github.io/vgmstream-web/
 
@@ -164,7 +154,7 @@ alternative (Sound Editor 2018):https://smacktalks.org/forums/topic/68040-sound-
 
 and to listen to the audios + check id: https://www.nexusmods.com/mafiadefinitiveedition/mods/98
 
-Voice:
+Voice (manual process with original files):
 
 Possible solutions/Not working: 
 
@@ -178,9 +168,10 @@ Possible solutions/Not working:
 
 3.  export all wem and bnk files using FusionTools or Ravioli Explorer and create new pck with it
 
-4.  Sound Editor (working) StreamsEng.pck only
+4.  Sound Editor (working)
+- originally only for StreamsEng.pck
 
-(To use the other streams .pck + soundbanks in the Sound Editor):
+(To use the originals streams .pck + soundbanks in the Sound Editor):
 
 5.  export all wem and bnk files using FusionTools or Ravioli Explorer (it may not work..... YES, YOU BETTER EXTRACT IT ONE BY ONE 💀 IN FUSIONTOOLS, IT'S THE SAFEST WAY), export 2428910049.bnk and 1051509953.bnk using HxD Editor or Ravioli Explorer (recommended) and create new pck with Sound Editor 2017/18 or Sound Editor 2.1.0.1 (working)
 
@@ -224,7 +215,7 @@ Best Choice:
 
 [SoundBanks](https://github.com/GdGohan/SonicRacingTransformedAndroidUpdate-NewVersion/raw/main/CustomPcksForSoundEditor/SoundBanks.zip)
 
--Mods
+## Mods
 
 Team Sonic Racing Music Mod And More
 
@@ -238,19 +229,20 @@ Recommended: MT Manager
 
 compression level: store or normal
 
--Multiplayer
+## Local Multiplayer
 
 Go to the first cup, finish it if you haven't already, and press the multiplayer icon (pressing on the home interface will not work, only in version v4.2 that it works)
 
--Installation (Apk+Obb)
+## Installation (Apk+Obb)
 
-(V1-V3)apk:choose one of these versions(to find out which is correct for your device, install the CPU-Z app):
+(V1-V3) apk:choose one of these versions(to find out which is correct for your device, install the CPU-Z app):
 Adreno,Mali,PowerVr,Tegra
 
-(Recommended) v4: any apk
+(Recommended - v4): any apk
 
-obb:move the correct obb to the "Android/obb/com.sega.sonic.transformed" folder
+obb:copy the correct obb to the "Android/obb/com.sega.sonic.transformed" folder
 
+## Extra Infos
 
 (EN) Sonic Racing Transformed Informations:
 
