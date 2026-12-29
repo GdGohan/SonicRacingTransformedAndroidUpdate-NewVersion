@@ -141,12 +141,12 @@ Voice: loop=0, stream=0 and ADPCM encode
 ### Tools for importing and exporting audio.
 
 (Music) (Recommended) [Fusion Tools](https://www.nexusmods.com/mafiadefinitiveedition/mods/98)
+or
+[Ringing Bloom](https://github.com/Silvris/RingingBloom/releases/tag/v2.1)
 
 [.Net 3.1](https://dotnet.microsoft.com/pt-br/download/dotnet/3.1)
 or
 [.Net Desktop 3.1](https://dotnet.microsoft.com/pt-br/download/dotnet/thank-you/runtime-desktop-3.1.0-windows-x64-installer)
-
-or [Ringing Bloom](https://github.com/Silvris/RingingBloom/releases/tag/v2.1)
 
 (experimental) [HxD editor](https://mh-nexus.de/en/downloads.php?product=HxD20)
 
